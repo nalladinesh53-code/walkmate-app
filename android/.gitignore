@@ -1,0 +1,48 @@
+# Flutter/Dart/Pub
+.dart_tool/
+.packages
+.pub/
+build/
+
+# Metadata
+.metadata
+
+# Android
+/android/.gradle
+/android/app/build
+/android/local.properties
+/android/captures/
+/android/gradlew
+/android/gradlew.bat
+/android/.cxx/
+
+# iOS
+/ios/Pods/
+/ios/.symlinks/
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+
+# macOS
+/macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Linux
+/linux/flutter/generated_plugin_registrant.*
+
+# Windows
+/windows/flutter/generated_plugin_registrant.*
+
+# Generated files
+GeneratedPluginRegistrant.java
+
+# Keystore (IMPORTANT - NEVER PUSH)
+key.properties
+**/*.keystore
+**/*.jks
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
